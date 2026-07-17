@@ -1,0 +1,6 @@
+{
+  "name": "Protocolo do Sono Profundo",
+  "description": "Página de vendas premium e de alta conversão do Protocolo do Sono Profundo – O Plano de 7 Passos para calar a mente, vencer a ansiedade noturna e dormir profundamente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
